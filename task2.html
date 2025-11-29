@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Glassy Navbar - Beginner Friendly</title>
+
+  <!-- Bootstrap CSS -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+
+  <style>
+    /* Background for whole page */
+    body {
+      margin: 0;
+      font-family: Poppins, sans-serif;
+      background: linear-gradient(to bottom right, #1b2735, #090a0f);
+      color: #f1f1f1;
+    }
+
+    /* Main glass navbar style */
+    .glass-navbar {
+      background: rgba(255, 255, 255, 0.08);
+      backdrop-filter: blur(12px);
+      margin: 20px auto;
+      width: 90%;
+      border-radius: 14px;
+      box-shadow: 0 6px 20px rgba(0, 0, 0, 0.35);
+      padding: 10px 20px;
+    }
+
+    /* Brand name */
+    .navbar-brand {
+      font-weight: 700;
+      font-size: 1.5rem;
+      color: #ffffff !important;
+      letter-spacing: 1px;
+    }
+
+    /* Nav links */
+    .nav-link {
+      color: #ffffff !important;
+      font-weight: 500;
+      padding: 8px 12px;
+      margin: 0 5px;
+      transition: 0.3s;
+      position: relative;
+    }
+
+    /* Simple underline hover */
+    .nav-link::after {
+      content: "";
+      width: 0;
+      height: 2px;
+      background-color: cyan;
+      position: absolute;
+      left: 0;
+      bottom: 0;
+      transition: 0.3s;
+    }
+
+    .nav-link:hover::after {
+      width: 100%;
+    }
+
+    .nav-link:hover {
+      color: cyan !important;
+      transform: scale(1.05);
+    }
+
+    /* Custom hamburger icon color */
+    .navbar-toggler-icon {
+      filter: brightness(0) invert(1);
+    }
+
+    /* About box */
+    .about-box {
+      width: 85%;
+      margin: 50px auto;
+      padding: 30px;
+      border-radius: 16px;
+      background: rgba(255, 255, 255, 0.10);
+      backdrop-filter: blur(15px);
+      box-shadow: 0 6px 25px rgba(0, 0, 0, 0.3);
+      text-align: center;
+    }
+
+    .about-box h2 {
+      font-size: 2rem;
+      margin-bottom: 15px;
+      color: cyan;
+    }
+
+    .about-box p {
+      line-height: 1.8;
+      font-size: 1.1rem;
+      color: #dcdcdc;
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- Glass Navbar -->
+  <nav class="navbar navbar-expand-lg glass-navbar">
+    <div class="container-fluid">
+      
+      <!-- Logo / Brand -->
+      <a class="navbar-brand" href="#">Tech Studio</a>
+
+      <!-- Hamburger Menu Button -->
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <!-- Menu Items -->
+      <div class="collapse navbar-collapse justify-content-end" id="menu">
+        <ul class="navbar-nav">
+          <li class="nav-item"><a class="nav-link" href="#">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="#">Projects</a></li>
+          <li class="nav-item"><a class="nav-link" href="#">Courses</a></li>
+          <li class="nav-item"><a class="nav-link" href="#">Contact</a></li>
+        </ul>
+      </div>
+
+    </div>
+  </nav>
+
+  <!-- About Section -->
+  <div class="about-box">
+    <h2>About Tech Studio</h2>
+    <p>
+      Tech Studio is a simple learning-friendly platform created to help beginners build their first
+      web projects using easy and modern techniques.  
+    </p>
+    <p>
+      We focus on practical learning, clean design, and helping new developers understand how real
+      websites are structured using HTML, CSS, and Bootstrap.
+    </p>
+    <p>
+      Whether you're exploring coding for the first time or practicing UI design, Tech Studio gives 
+      you a smooth starting point with clear examples and small beginner projects.
+    </p>
+  </div>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
